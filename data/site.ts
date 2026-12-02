@@ -10,7 +10,7 @@ export const SITE = {
   credit: {
     prefix: "Built and operated by",
     name: "Lee Enterprises Unlimited",
-    url: "https://www.leeenterprisesunlimited.com/",
+    url: "https://leeenterprisesunlimited.com",
   },
   // The live domain. NEXT_PUBLIC_SITE_URL (set in Vercel) can override it.
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tworoadstravelservice.com",
